@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Hub</title>
+  <style>
+    :root {
+      --ink: #2c2c2c;
+      --muted: #5c5c5c;
+      --line: #d8d4cc;
+      --paper: #f7f5f1;
+      --card: #ffffff;
+      --accent: #3f4a3c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.8rem;
+      font-weight: normal;
+      letter-spacing: 0.01em;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      font-weight: normal;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 4px;
+    }
+    p { margin: 0 0 8px; }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    .summary {
+      background: var(--card);
+      border: 1px solid var(--line);
+      padding: 16px 18px;
+    }
+    .figures {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.95rem;
+    }
+    .figures th, .figures td {
+      text-align: left;
+      padding: 7px 8px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    .figures th { color: var(--muted); font-weight: normal; }
+    ul.bots {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+    }
+    ul.bots li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--line);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.98rem;
+    }
+    ul.bots li:last-child { border-bottom: 0; }
+    a { color: #1f4e79; }
+    .pending { color: var(--muted); }
+    footer {
+      margin-top: 28px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Dashboard Hub</h1>
+      <p class="muted">Advantage Plus Construction Group and Max Specialties LLC, kept as separate businesses.</p>
+    </header>
+
+    <section class="summary" aria-label="Dashboard Hub summary">
+      <p><strong>Refresh schedule:</strong> once a day at 8:00 AM PT. A dashboard stamped between 8:00 and 8:35 AM PT counts as on time.</p>
+      <p class="muted">Last hub refresh recorded in the cached audit: Dec 15, 2026, 8:07 AM PT. Figures below are from the HR snapshot of Dec 15, 2026, 8:03 AM PT.</p>
+      <p class="muted">Payroll equivalent is the BLS OEWS May 2025 Sacramento hourly median for each bot's closest occupation. Daily is hourly times 8. Yearly is hourly times 2,080.</p>
+      <table class="figures">
+        <thead>
+          <tr><th>Group</th><th>Bots</th><th>Yearly payroll equivalent</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Advantage Plus Construction Group</td><td>7</td><td>$609,232.00</td></tr>
+          <tr><td>Max Specialties LLC</td><td>9</td><td>$678,641.60</td></tr>
+          <tr><td>Shared specialists</td><td>13</td><td>$1,323,524.80</td></tr>
+        </tbody>
+      </table>
+      <p class="muted" style="margin-top:10px;">All 29 bots together, as recorded on the HR Dashboard: $1,255.48/hr, $10,043.84/day, $2,611,398.40/yr. The earlier $1,133.41/hr, $9,067.28/day, $2,357,492.80/yr figures were the 27-bot totals, before HR Director and APCG Website were added.</p>
+    </section>
+
+    <h2>Leadership</h2>
+    <ul class="bots">
+      <li><span>COO</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/5752e2f5-c509-4642-a10a-c0ce3aba0e29">Dashboard</a></li>
+      <li><span>APCG Chief of Staff</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/e564a89c-2d04-4a7c-8942-e5d76c4e5323">Dashboard</a></li>
+      <li><span>Max Specialties Chief of Staff</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/4601aa47-f7c0-49b2-a338-ce23b8b53393">Dashboard</a></li>
+      <li><span>APCG Approvals</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/ebf6c73b-c66a-41ce-9c53-17482674a660">Dashboard</a></li>
+    </ul>
+
+    <h2>Shared specialists</h2>
+    <ul class="bots">
+      <li><span>Dashboard Hub</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/d693c1b4-47ea-4369-a6d7-fe1d952e9751">Dashboard</a></li>
+      <li><span>Social Media Manager</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/9b7c9f1f-911b-45ec-b1ae-f3d4b693615a">Dashboard</a></li>
+      <li><span>Hard Copy</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/b1b194ae-8f1a-45e3-818e-53170c8c441f">Dashboard</a></li>
+      <li><span>Video Copy</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/99691c3e-f11c-4f0f-bfae-9861e883c42f">Dashboard</a></li>
+      <li><span>Comments and Trends</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/f3e51faf-a38f-48b4-b273-6fe710206e23">Dashboard</a></li>
+      <li><span>Trend &amp; Competitor Scout</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/c79ffbc7-73be-4e39-93c9-7cbea9226e9b">Dashboard</a></li>
+      <li><span>Permit Leads</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/ed81747d-6a7d-45a7-b8ba-10af88e0a508">Dashboard</a></li>
+      <li><span>Projects</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/6bf0c193-ae3f-44fc-8a6b-4d9b459272f6">Dashboard</a></li>
+      <li><span>Hardie Price Tracker</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/440afe5e-601c-4c82-bfb4-3a5aff6de977">Dashboard</a></li>
+      <li><span>Residential Estimator</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/8f3da505-ee71-434c-b365-44001784d076">Dashboard</a></li>
+      <li><span>Job Getter</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/73032708-967e-4ebd-9830-264afe0e2712">Dashboard</a></li>
+      <li><span>HR Director</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/63056250-8519-446f-a260-d6b29b2a9a5c">Dashboard</a></li>
+    </ul>
+
+    <h2>Advantage Plus Construction Group</h2>
+    <ul class="bots">
+      <li><span>APCG CRM</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/facaf86b-4698-4428-a809-9e486481245c">Dashboard</a></li>
+      <li><span>Eve, woman's perspective</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/72b5b04c-c542-47f1-ac8b-55c8e6f3a916">Dashboard</a></li>
+      <li><span>Bill, man's perspective</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/16acb8dc-e982-494e-ab74-b83cac88d25e">Dashboard</a></li>
+      <li><span>APCG Schedule</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/07c747a9-80c0-4747-ad68-f3fbb26a8664">Dashboard</a></li>
+      <li><span>APCG Website</span><span class="pending">Pending – no dashboard yet</span></li>
+    </ul>
+
+    <h2>Max Specialties LLC</h2>
+    <ul class="bots">
+      <li><span>Cavitt</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/a0112e0f-2618-44f8-87dc-94b3c6c8b445">Dashboard</a></li>
+      <li><span>Max Specialties · Generac</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/c626ea01-e29d-4bb7-9e77-cd3c2c31c171">Dashboard</a></li>
+      <li><span>Max Specialties · Trooper Construction</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/fa4dcc03-39a9-4618-9c81-77f9c65b0cdf">Dashboard</a></li>
+      <li><span>Max Specialties · A2 Builders</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/792f97c2-4547-4146-973d-09ce72dfb09a">Dashboard</a></li>
+      <li><span>Max Specialties · Advantage Building Solutions</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/94044307-2072-4a2c-b5e7-3a687b30498b">Dashboard</a></li>
+      <li><span>Max Specialties · Land Gorilla</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/1213db3f-732e-471c-ae1d-d21a5b52bf16">Dashboard</a></li>
+      <li><span>Max Specialties · Tapia Stucco Works</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/fa7a6eef-6acb-43e8-8d9f-281036d9f6aa">Dashboard</a></li>
+      <li><span>Max Specialties · North Pacific Concrete Inc</span><a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/c776997b-c200-469c-9d30-1be55c1f4b3b">Dashboard</a></li>
+    </ul>
+
+    <footer>
+      <a href="https://cursor.com/canvas/store-f3b47b56-27e5-40de-a922-9e48a29524b4/d693c1b4-47ea-4369-a6d7-fe1d952e9751">Dashboard Hub — APCG &amp; Max Specialties</a>
+    </footer>
+  </main>
+</body>
+</html>
